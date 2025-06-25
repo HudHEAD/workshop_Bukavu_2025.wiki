@@ -17,3 +17,15 @@ sont des exemples de documents, tant du point de vue visuel que du point de vue 
 
 5. [Bibliographie]()
 est l'ensemble de la documentation fondamentale pour la construction du projet.
+
+## Programme du workshop
+
+Mercredi | 2 | Introduction au workshopPrésentationsLes défis de BukavuLa Grande MaquetteReprésentation architecturaleLes enjeux du workshopGaussian Splatting et CartographieMise en place et exerciceProgramme de la semaine | Mac, Dag et JavierTousMacDagJavierMac, Dag et JavierGithubGithubMac, Dag et Javier
+-- | -- | -- | --
+Jeudi | 3 | Identification des lieuxEnregistrements photos et ambiances sonoresDessin cartographique manuel, division des sites en portions de scan | Assistant·es et étudiant·es
+Vendredi | 4 | Première analyse des données et sélection des sites en détailConcept de cartographie | Mac, Dag et Javier
+Samedi | 5 | Prises de vues vidéos selon découpage des sites.Mise en ligne des vidéos avec nomenclature en référence aux divisions de sites. (Avant minuit) | Assistant·es et étudiant·es
+Dimanche | 6 | PauseCalcul des nuages de points pour les sites retenus à partir des vidéos | TousAida & Damien
+Lundi | 7 | Travail de cartographie | Mac, Dag et Javier (Aida & Damien remote support)
+Mardi | 8 | Prises de vues complémentairesTravail de cartographie | Assistant·es et étudiant·esMac, Dag et Javier (Aida & Damien remote support)
+Mercredi | 9 | Travail de cartographieDiscussion des résultats | Tous (Aida & Damien online)
