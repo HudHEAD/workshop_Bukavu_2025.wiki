@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1.-Aquisition-des-données.md",
+                "file": "0.-Brief.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1.-Aquisition-des-données"
+              "title": "0.-Brief"
             }
           }
         ]
@@ -167,12 +167,12 @@
   },
   "active": "71f4f8b47b22ec75",
   "lastOpenFiles": [
+    "1.-Aquisition-des-données.md",
     "Home.md",
     "3.-Narrations-urbaines.md",
     "Assemblage des données.md",
     "2.-Assemblage-des-données.md",
     "2.-assemblage-des-donnees.md",
-    "1.-Aquisition-des-données.md",
     "Welcome.md",
     "create a link.md",
     "0.-Brief.md"
