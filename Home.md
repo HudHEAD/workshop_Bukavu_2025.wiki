@@ -10,5 +10,10 @@ Ce site a été créé pour un atelier mené avec des étudiants en architecture
 fait référence au processus technique de construction de modèles à partir du matériel visuel collecté.
 
 3. [Cartographie critique]()
-4. [Références]()
+fait référence au processus de conception réalisé avec les modèles construits et toutes les incofractions de la construction du contexte.
+
+4. [Références]() 
+sont des exemples de documents, tant du point de vue visuel que du point de vue du concept. En plus d'une base de données d'autres projets développés à Bukavu.
+
 5. [Bibliographie]()
+est l'ensemble de la documentation fondamentale pour la construction du projet.
