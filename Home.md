@@ -1,20 +1,12 @@
 ## Introduction
-*Apprendre de Bukavu : Le dessin humanitaire dans une ville non planifiée | Learning form Bukavu: Hummanitarian Drawing in a un‐planned city*
+*Apprendre de Bukavu : Le dessin humanitaire dans une ville non planifiée | Learning from Bukavu: Humanitarian Drawing in an un‐planned city*
 
-Ce site a été créé pour un atelier mené avec des étudiants en architecture de l'UCB - qui se concentre spécifiquement sur l'utilisation des téléphones portables - afin de collecter des données dans différents quartiers de Bukavu, en particulier en ce qui concerne les établissements informels et la façon dont ces zones communiquent avec le reste, et de transformer ces informations en matériel graphique permettant de repenser ces espaces. La méthodologie suivie dans l'atelier consiste à utiliser, en temps réel et sur place, des vidéos préparées par les étudiants de Bukavu et à les transformer en splats gaussiens 3D, en modèles de nuages de points et enfin en cartes. Ces modèles, qui permettent de détailler des constructions que l'analyse architecturale laisse généralement dans l'ombre, sont combinés à des logiciels 3D interactifs afin de superposer des couches invisibles telles que les relations entre les populations ou des éléments plus qu'humains tels que des moteurs de jeu, dans le but de générer les plans et les modèles qui manquent à la population et de lui donner ainsi la possibilité de planifier - ou de concevoir - de meilleures solutions de rechange.
+Ce site a été créé pour un atelier mené avec des étudiants en architecture de l'UCB — qui se concentre spécifiquement sur l'utilisation des téléphones portables — afin de collecter des données dans différents quartiers de Bukavu, en particulier en ce qui concerne les établissements informels et la façon dont ces zones communiquent avec le reste, et de transformer ces informations en matériel graphique permettant de repenser ces espaces. La méthodologie suivie dans l'atelier consiste à utiliser, en temps réel et sur place, des vidéos préparées par les étudiants de Bukavu et à les transformer en splats gaussiens 3D, en modèles de nuages de points et enfin en cartes. Ces modèles, qui permettent de détailler des constructions que l'analyse architecturale laisse généralement dans l'ombre, sont combinés à des logiciels 3D interactifs afin de superposer des couches invisibles telles que les relations entre les populations ou des éléments plus qu'humains, à l'aide de moteurs de jeu, dans le but de générer les plans et les modèles qui manquent à la population et de lui donner ainsi la possibilité de planifier — ou de concevoir — des designs alternatifs.
 
 ## Sections
-0. [Brief]() contient toutes les informations pratiques du workshop, tel qu'une contextualisation plus large, le programme, les périmètre de travail et le matériel nécessaire.
-1. [Aquisition des données](https://github.com/HudHEAD/workshop_Bukavu_2025/wiki/Aquisition-des-donn%C3%A9es) fait référence à l'analyse et à la documentation des zones de travail, y compris le matériel photographique et sonore et la collecte de témoignages.
-
-2. [Assemblage des données]()
-fait référence au processus technique de construction de modèles à partir du matériel visuel collecté.
-
-3. [Cartographie critique]()
-fait référence au processus de conception réalisé avec les modèles construits et toutes les incofractions de la construction du contexte.
-
-4. [Références]() 
-sont des exemples de documents, tant du point de vue visuel que du point de vue du concept. En plus d'une base de données d'autres projets développés à Bukavu.
-
-5. [Bibliographie]()
-est l'ensemble de la documentation fondamentale pour la construction du projet.
+0. [[Brief](https://claude.ai/chat/5dba5ad9-73ba-4786-af68-8e3dbed8079e)]() contient toutes les informations pratiques du workshop, telles qu'une contextualisation plus large, le programme, les périmètres de travail et le matériel nécessaire.
+1. [[Acquisition des données](https://github.com/HudHEAD/workshop_Bukavu_2025/wiki/Aquisition-des-donn%C3%A9es)](https://github.com/HudHEAD/workshop_Bukavu_2025/wiki/Aquisition-des-donn%C3%A9es) fait référence à l'analyse et à la documentation des zones de travail, y compris le matériel photographique et sonore et la collecte de témoignages.
+2. [[Assemblage des données](https://claude.ai/chat/5dba5ad9-73ba-4786-af68-8e3dbed8079e)]() fait référence au processus technique de construction de modèles à partir du matériel visuel collecté.
+3. [[Cartographie critique](https://claude.ai/chat/5dba5ad9-73ba-4786-af68-8e3dbed8079e)]() fait référence au processus de conception réalisé avec les modèles construits et toutes les informations relatives à la construction du contexte.
+4. [[Références](https://claude.ai/chat/5dba5ad9-73ba-4786-af68-8e3dbed8079e)]() sont des exemples de documents, tant du point de vue visuel que du point de vue du concept, en plus d'une base de données d'autres projets développés à Bukavu.
+5. [[Bibliographie](https://claude.ai/chat/5dba5ad9-73ba-4786-af68-8e3dbed8079e)]() est l'ensemble de la documentation fondamentale pour la construction du projet.
