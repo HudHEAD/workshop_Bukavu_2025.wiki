@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "734693c6dc112d58",
+        "id": "35038ac88a98c187",
         "type": "tabs",
         "children": [
           {
-            "id": "e711cedd22722e43",
+            "id": "71f4f8b47b22ec75",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -162,8 +162,9 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "e711cedd22722e43",
+  "active": "71f4f8b47b22ec75",
   "lastOpenFiles": [
+    "1.-Aquisition-des-données.md",
     "Welcome.md",
     "create a link.md",
     "0.-Brief.md"
