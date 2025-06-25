@@ -20,7 +20,6 @@ est l'ensemble de la documentation fondamentale pour la construction du projet.
 
 ## Programme du workshop
 
-
 | Jours      | Programme                                                                                                                                                                                                                                       | Intervenant·e·s                                                                                                    |
 | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
 | Mercredi 2 | Introduction au workshop<br>Présentations<br>Les défis de Bukavu<br>La Grande Maquette<br>Représentation architecturale<br>Les enjeux du workshop<br>Gaussian Splatting et Cartographie<br>Mise en place et exercice<br>Programme de la semaine | Mac, Dag et Javier<br>Tous<br>Mac<br>Dag<br>Javier<br>Mac, Dag et Javier<br>Github<br>Github<br>Mac, Dag et Javier |
