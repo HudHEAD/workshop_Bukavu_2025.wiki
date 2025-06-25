@@ -3,7 +3,7 @@
 
 Ce site a été créé pour un atelier mené avec des étudiants en architecture de l'UCB — qui se concentre spécifiquement sur l'utilisation des téléphones portables — afin de collecter des données dans différents quartiers de Bukavu, en particulier en ce qui concerne les établissements informels et la façon dont ces zones communiquent avec le reste, et de transformer ces informations en matériel graphique permettant de repenser ces espaces. La méthodologie suivie dans l'atelier consiste à utiliser, en temps réel et sur place, des vidéos préparées par les étudiants de Bukavu et à les transformer en splats gaussiens 3D, en modèles de nuages de points et enfin en cartes. Ces modèles, qui permettent de détailler des constructions que l'analyse architecturale laisse généralement dans l'ombre, sont combinés à des logiciels 3D interactifs afin de superposer des couches invisibles telles que les relations entre les populations ou des éléments plus qu'humains, à l'aide de moteurs de jeu, dans le but de générer les plans et les modèles qui manquent à la population et de lui donner ainsi la possibilité de planifier — ou de concevoir — des designs alternatifs.
 
-## Sections
+## Pages du wiki
 0. [Brief]() contient toutes les informations pratiques du workshop, telles qu'une contextualisation plus large, le programme, les périmètres de travail et le matériel nécessaire.
 1. [Acquisition des données](https://github.com/HudHEAD/workshop_Bukavu_2025/wiki/Aquisition-des-donn%C3%A9es) fait référence à l'analyse et à la documentation des zones de travail, y compris le matériel photographique et sonore et la collecte de témoignages.
 2. [Assemblage des données]() fait référence au processus technique de construction de modèles à partir du matériel visuel collecté.
