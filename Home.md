@@ -5,10 +5,11 @@ Ce site a été créé pour un atelier mené avec des étudiants en architecture
 
 ## Sections
 1. [Aquisition des données](https://github.com/HudHEAD/workshop_Bukavu_2025/wiki/Aquisition-des-donn%C3%A9es)
-
 La construction du contexte fait référence à l'analyse et à la documentation des zones de travail, y compris le matériel photographique et sonore et la collecte de témoignages.
 
 2. [Assemblage des données]()
+L'assemblage des données fait référence au processus technique de construction de modèles à partir du matériel visuel collecté.
+
 3. [Cartographie critique]()
 4. [Références]()
 5. [Bibliographie]()
