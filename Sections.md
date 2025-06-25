@@ -1,5 +1,0 @@
-1. [Aquisition des données](https://github.com/HudHEAD/workshop_Bukavu_2025/wiki/Aquisition-des-donn%C3%A9es)
-2. [Assemblage des données]()
-3. [Cartographie critique]()
-4. [Références]()
-5. [Bibliographie]()
