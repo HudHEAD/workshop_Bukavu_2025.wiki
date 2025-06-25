@@ -1,5 +1,6 @@
 ## Introduction
 *Apprendre de Bukavu : Le dessin humanitaire dans une ville non planifiée*
+
 Ce site a été créé pour un atelier mené avec des étudiants en architecture de l'UCB - qui se concentre spécifiquement sur l'utilisation des téléphones portables - afin de collecter des données dans différents quartiers de Bukavu, en particulier en ce qui concerne les établissements informels et la façon dont ces zones communiquent avec le reste, et de transformer ces informations en matériel graphique permettant de repenser ces espaces. La méthodologie suivie dans l'atelier consiste à utiliser, en temps réel et sur place, des vidéos préparées par les étudiants de Bukavu et à les transformer en splats gaussiens 3D, en modèles de nuages de points et enfin en cartes. Ces modèles, qui permettent de détailler des constructions que l'analyse architecturale laisse généralement dans l'ombre, sont combinés à des logiciels 3D interactifs afin de superposer des couches invisibles telles que les relations entre les populations ou des éléments plus qu'humains tels que des moteurs de jeu, dans le but de générer les plans et les modèles qui manquent à la population et de lui donner ainsi la possibilité de planifier - ou de concevoir - de meilleures solutions de rechange.
 
 ## Sections
