@@ -1,1 +1,1 @@
-[Acquisition](1.-acquisition-des-données)
+[Acquisition](1.-Acquisition-des-données)
