@@ -1,1 +1,1 @@
-[Acquisition](workshop_Bukavu_2025/1.-acquisition-des-donnees.md)
+[Acquisition](workshop_Bukavu_2025/1.-acquisition-des-donnees.html)
