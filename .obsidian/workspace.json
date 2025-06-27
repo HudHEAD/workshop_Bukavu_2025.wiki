@@ -201,8 +201,11 @@
   },
   "active": "af4bf2535b902e5b",
   "lastOpenFiles": [
+<<<<<<< Updated upstream
     "Link-test-syntax.md",
     "1.-Acquisition-des-données.md",
+=======
+>>>>>>> Stashed changes
     "2.-Assemblage-des-données.md",
     "0.-Brief.md",
     "1.-Aquisition-des-données.md",
