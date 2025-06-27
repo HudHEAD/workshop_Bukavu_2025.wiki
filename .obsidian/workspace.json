@@ -47,16 +47,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1.-Aquisition-des-données.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1.-Aquisition-des-données"
+              "title": "Home"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -202,10 +201,12 @@
   },
   "active": "af4bf2535b902e5b",
   "lastOpenFiles": [
-    "1.-Aquisition-des-données.md",
-    "0.-Brief.md",
-    "Home.md",
+    "Link-test-syntax.md",
+    "1.-Acquisition-des-données.md",
     "2.-Assemblage-des-données.md",
+    "0.-Brief.md",
+    "1.-Aquisition-des-données.md",
+    "Home.md",
     "3.-Narrations-urbaines.md",
     "Assemblage des données.md",
     "2.-assemblage-des-donnees.md",
