@@ -1,1 +1,1 @@
-[Acquisition](1.-acquisition-des-donnees.md)
+[Acquisition](/1.-acquisition-des-donnees.md)
