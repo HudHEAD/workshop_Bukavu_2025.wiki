@@ -35,7 +35,8 @@
               "title": "6.-Troubleshooting"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -180,14 +181,24 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "71f4f8b47b22ec75",
+  "active": "970f3bf185164ca0",
   "lastOpenFiles": [
+    "2.-Assemblage-des-données.md",
+    "6.-Troubleshooting.md",
+    "Tutora Blender/Blender_1_Importation.mov",
+    "Tutora Blender/Blender_1_Importation.mov.sb-93602bb0-rTDAPr-videoSegment2.mov",
+    "Tutora Blender/Blender_1_Importation.mov.sb-93602bb0-4wh4Hd-videoSegment1.mov",
+    "Tutora Blender/Blender_1_Importation.mov.sb-93602bb0-Lm4c5t-otherTracks.mov",
+    "Tutora Blender/Blender_4_Visualisation.mp4",
+    "Tutora Blender/Blender_3_Traitement.mp4",
+    "Tutora Blender/Blender_2_Nettoyage.mp4",
+    "Tutora Blender/Blender_1_Importation.mp4",
+    "Tutora Blender/Blender_0_Parametres-Addon.mp4",
+    "Tutora Blender",
     "0.-Brief.md",
     "1.-Acquisition-des-données.md",
-    "2.-Assemblage-des-données.md",
     "3.-Narrations-urbaines.md",
     "4.-Références.md",
-    "6.-Troubleshooting.md",
     "5.-Bibliographie.md",
     "Home.md",
     "Link-test-syntax.md",
