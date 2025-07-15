@@ -1,5 +1,5 @@
 ## Introduction
-_Apprendre de Bukavu : Le dessin humanitaire dans une ville non planifiée | Learning from Bukavu: Humanitarian Drawing in an un‐planned city_
+_Apprendre de Bukavu : Le dessin humanitaire dans un quartier non planifiée | Learning from Bukavu: Humanitarian Drawing in an un‐planned Neighbourhood_
 
 Cet atelier, mené avec des étudiant·e·s en architecture de l'UCB, vise à établir des narrations urbaines, des cartographies sensibles, capables d'exprimer les enjeux de développement de la ville de Bukavu. À partir de leurs téléphones portables, les étudiant·e·s collectent des données depuis différents points de Bukavu. Cet objet banalisé voit sa capacité de collecte de données détournée. Une forme de piratage permettant aux usagèr·e·s d'apprendre de leur environnement, d'en collecter des fragments et de le réimaginer.
 Le workshop offre l'occasion de reconsidérer ces données, de les subvertir en un matériel graphique permettant de repenser ces espaces. Une réappropriation des pratiques de cartographie, à partir de la petite échelle, de la population et de ses enjeux, afin de lui donner ainsi la possibilité de planifier ou concevoir des designs alternatifs.
